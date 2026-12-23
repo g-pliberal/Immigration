@@ -84,12 +84,61 @@ SOURCES = [
          "La condition de cinq ans de séjour régulier autorisant à travailler "
          "pour le RSA — la règle que le programme maintient, et dont il "
          "refuse d'étendre le principe."),
-        ("https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A32011L0098",
-         "Directive 2011/98/UE — permis unique",
-         "Quatre mois pour statuer sur une demande de permis (art. 5), et "
-         "égalité de traitement en matière de sécurité sociale (art. 12). "
-         "Le premier fonde notre engagement 2 ; le second interdisait notre "
-         "ancien engagement 5."),
+        ("https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A32024L1233",
+         "Directive (UE) 2024/1233 — permis unique",
+         "Elle remplace la directive 2011/98/UE, et devait être transposée "
+         "avant le 21 mai 2026 : 90 jours pour statuer au lieu de quatre "
+         "mois, changement d'employeur facilité, protection en cas de "
+         "chômage. L'égalité de traitement en matière de sécurité sociale, "
+         "qui interdisait notre ancien engagement 5, demeure."),
+        ("https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055023061",
+         "Décret n° 2026-1001 du 26 octobre 2026 — droits des étrangers "
+         "autorisés à travailler",
+         "La transposition française : 90 jours pour décider d'une carte de "
+         "séjour, 30 de plus pour un dossier complexe, et toujours un refus "
+         "en cas de silence ; six mois au lieu de douze avant de pouvoir "
+         "changer d'employeur ; trois mois de chômage involontaire sans "
+         "retrait de la carte « travailleur temporaire »."),
+        ("https://www.justice.fr/fiche/carte-sejour-pluriannuelle-generale",
+         "Service Public — la carte de séjour pluriannuelle",
+         "En principe quatre ans, après une première année de séjour ; pour "
+         "un étudiant, la durée qui reste de son cycle d'études."),
+        ("https://www.service-public.gouv.fr/particuliers/vosdroits/F15898",
+         "Service Public — la carte de séjour « salarié » ou « travailleur "
+         "temporaire »",
+         "Travail permis dès l'arrivée, validation du visa dans les trois "
+         "mois, et ce que devient la carte en cas de chômage."),
+        ("https://www.service-public.gouv.fr/particuliers/vosdroits/F17319",
+         "Service Public — la carte « recherche d'emploi »",
+         "Un an pour les diplômés d'un master, avec le droit de travailler "
+         "sans autorisation si l'emploi correspond aux études et dépasse "
+         "2 846 € bruts par mois."),
+        ("https://www.service-public.gouv.fr/particuliers/vosdroits/F21516",
+         "Service Public — la carte « travailleur saisonnier »",
+         "Trois ans au plus, six mois de travail par an."),
+        ("https://www.justice.fr/fiche/autorisation-travail-salarie-"
+         "etranger-france",
+         "Service Public — qui a besoin d'une autorisation de travail",
+         "Titre par titre. Le saisonnier en a besoin même avec sa carte."),
+        ("https://www.justice.fr/notice/idtdb2039-refus-votre-demande-"
+         "autorisation-travail",
+         "Service Public — le refus d'une autorisation de travail",
+         "Deux mois de silence de l'administration valent refus."),
+        ("https://www.justice.fr/fiche/acces-travail-demandeur-asile",
+         "Service Public — le travail des demandeurs d'asile",
+         "Interdit les six premiers mois, puis sur autorisation ; deux mois "
+         "de silence valent alors accord."),
+        ("https://www.gisti.org/IMG/pdf/circ_2024-02-05_admission_au_sejour_"
+         "sur_experience_pro_dans_metiers_en_tension.pdf",
+         "Circulaire du 5 février 2024 — admission au séjour dans les "
+         "métiers en tension",
+         "C'est le salarié, et non l'employeur, qui dépose la demande, et la "
+         "preuve se fait par faisceau d'indices."),
+        ("https://demarche.numerique.gouv.fr/statistiques/prefecture-de-l-"
+         "essonne-demande-d-admission-except",
+         "Préfecture de l'Essonne — délais d'instruction, métiers en tension",
+         "Six mois au mieux, environ neuf pour un dossier incomplet, relevés "
+         "en décembre 2026. Une préfecture, pas une moyenne nationale."),
         ("https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049049130",
          "Loi n° 2024-42 du 26 janvier 2024",
          "La dernière grande loi, « pour contrôler l'immigration, améliorer "
@@ -101,7 +150,10 @@ SOURCES = [
          "La censure d'une trentaine d'articles de la loi de 2024 — quotas "
          "migratoires, regroupement familial, caution étudiante — pour "
          "l'essentiel comme cavaliers législatifs, donc pour un motif de "
-         "procédure."),
+         "procédure. Les quotas et le débat annuel obligatoire l'ont été pour "
+         "une autre raison : la loi ne peut pas les imposer au Parlement "
+         "(paragraphes 6 à 8). C'est ce qui a fait récrire notre "
+         "engagement 7."),
         ("https://www.conseil-constitutionnel.fr/decision/2024/20246RIP.htm",
          "Conseil constitutionnel, décision n° 2024-6 RIP du 11 avril 2024",
          "La décision qui a fait changer ce programme d'avis. Une condition "
@@ -516,6 +568,40 @@ Elle ne corrige aucune erreur ; elle tient le site à jour.</p>
           "européen, hors mission"]],
         legende="Ce que la relecture de novembre 2026 a mis à jour.",
         classes_colonnes=["long", "long"])
+
+    corps += """
+<h3 id="corrections-decembre-2026">Les corrections de décembre 2026</h3>
+<p>Une évaluation d'ensemble a relevé quatre erreurs de fond. Elles sont
+corrigées ici ; les chiffres, eux, n'ont pas été relus à cette occasion.</p>
+"""
+    corps += g.tableau(
+        ["Ce que le site disait", "Pourquoi c'était faux ou fragile",
+         "Ce qu'il dit maintenant"],
+        [["Un débat annuel « obligatoire » au Parlement, par la loi",
+          "Le Conseil constitutionnel a censuré cette obligation le "
+          "25 janvier 2024, dans la décision que nous citions pour les quotas",
+          "Le rapport annuel est dans la loi ; le débat est un engagement "
+          "politique, et le site dit pourquoi"],
+         ["Quatre mois pour statuer, selon la directive 2011/98",
+          "La directive 2024/1233 l'a remplacée, et le décret du 26 octobre "
+          "2026 l'a transposée",
+          "90 jours, un changement d'employeur possible après six mois, et un "
+          "silence qui vaut toujours refus"],
+         ["Un comparateur où le programme faisait gagner du temps dans les "
+          "cinq cas, jusqu'à deux ans",
+          "Il additionnait des délais qui courent ensemble, comptait une "
+          "attente déjà accomplie et un accord d'employeur qui n'est pas "
+          "exigé, et promettait au saisonnier une réponse en quinze jours "
+          "absente du programme",
+          "Seules les étapes qui se suivent s'additionnent, et chaque durée "
+          "dit sa source. Le gain subsiste dans deux cas sur cinq"],
+         ["Un titre de quatre ans « au lieu d'un an renouvelé chaque année »",
+          "La carte de quatre ans existe déjà, en principe après une première "
+          "année",
+          "Ce que le programme ajoute : dès le premier titre, contrats courts "
+          "compris"]],
+        legende="Ce qu'une évaluation de décembre 2026 a fait corriger.",
+        classes_colonnes=["long", "long", "long"])
 
     corps += """
 <h2 id="limites">Les limites de ce site</h2>

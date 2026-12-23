@@ -73,6 +73,7 @@ scripts/construire.py            écrit les pages
 scripts/verifier.py              vérifie le dépôt sans rien installer
 tests/test_chiffrage.py          les mécanismes et les promesses du chiffrage
 tests/test_editions.py           le calendrier des sources et ce qu'il signale
+tests/test_parcours.py           les durées du comparateur et leurs sources
 ```
 
 Les durées et les étapes du comparateur sont écrites dans
@@ -187,7 +188,7 @@ corrige en silence donne à penser qu'il a quelque chose à cacher. En résumé 
   l'ordre des motifs a changé) ;
 - **le pacte européen** appliqué depuis le 12 juin 2026 et **l'expiration de
   l'article L. 435-4** au 31 décembre 2026 sont traités ;
-- **un septième engagement** répond à « qui décide ? » : débat annuel,
+- **un septième engagement** répond à « qui décide ? » : rapport annuel,
   critères révisables, et trois seuils chiffrés qui nous donneraient tort ;
 - **le comparateur a trois colonnes**, l'étape consulaire est rétablie et les
   barres promises sont hachurées ;

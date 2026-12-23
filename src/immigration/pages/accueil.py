@@ -37,9 +37,10 @@ ENGAGEMENTS = [
      "le délai. Aujourd'hui le silence de l'administration vaut refus, ce qui "
      "fait de la lenteur un instrument de politique publique."),
     ("4 ans", "Un titre pluriannuel dès la première délivrance.",
-     "Quatre ans pour le travail et les études, renouvelables en ligne, au "
-     "lieu d'un an renouvelé chaque année. Le titre survit à la perte "
-     "d'emploi pendant douze mois. La France a délivré 384 230 premiers "
+     "Quatre ans pour le travail et les études, renouvelables en ligne. "
+     "Aujourd'hui, la carte de quatre ans existe, mais après une première "
+     "année probatoire. Le titre survit à la perte d'emploi pendant douze "
+     "mois, contrats courts compris. La France a délivré 384 230 premiers "
      "titres l'an dernier et en a renouvelé 955 080 : les files sont faites "
      "de gens déjà en règle."),
     # Le chiffre affiché est celui que nous nous engageons à tenir, pas la
@@ -63,7 +64,8 @@ ENGAGEMENTS = [
      "ne peut pas ou ne veut pas — le Conseil d'État l'impose depuis 2022 —, "
      "un rendez-vous sous quinze jours, et la gratuité des renouvellements."),
     ("1 / an", "Ce qui nous donnerait tort, écrit d'avance.",
-     "Un débat annuel au Parlement sur des indicateurs publiés, des critères "
+     "Un rapport annuel au Parlement sur des indicateurs publiés, un débat "
+     "que notre Gouvernement ouvrirait chaque année, des critères "
      "révisables par la loi, et trois seuils chiffrés dont le franchissement "
      "nous obligerait à corriger le tir. Nous refusons les quotas — censurés "
      "en 2024 — mais pas le contrôle démocratique."),

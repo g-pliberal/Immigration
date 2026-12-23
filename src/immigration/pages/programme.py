@@ -161,10 +161,15 @@ réputé délivré, et l'administration délivre le document matériel sur simpl
 demande.</p>
 <p>C'est la règle de droit commun française depuis la loi du 12 novembre 2013 —
 le silence de l'administration vaut acceptation — dont le droit des étrangers
-est l'une des principales exceptions. C'est aussi, en plus strict, ce que la
-directive européenne sur le permis unique impose déjà : quatre mois pour
-statuer. Nous proposons huit semaines. Le préfet conserve tous ses pouvoirs de
-refus : il doit seulement les exercer dans un délai.</p>
+est l'une des principales exceptions. C'est aussi, en plus strict, ce que le
+droit européen impose déjà : la directive 2024/1233 sur le permis unique, qui
+a remplacé celle de 2011, donne 90 jours pour statuer, et le décret du
+26 octobre 2026 l'a inscrit dans le droit français, avec 30 jours de plus pour
+un dossier complexe. <strong>L'écart sur le délai est donc plus mince qu'il ne
+l'était : huit semaines contre treize.</strong> La vraie différence est
+ailleurs : aujourd'hui, au bout des 90 jours, le silence vaut refus. Le préfet
+conserve tous ses pouvoirs de refus : il doit seulement les exercer dans un
+délai.</p>
 """
 
     corps += g.cle(
@@ -211,8 +216,15 @@ le premier titre, renouvelable en ligne sans présence physique quand rien n'a
 changé. Dix ans — la carte de résident — après cinq ans de séjour régulier,
 sur critères objectifs. Le titre n'est plus attaché à un employeur : il suit la
 personne.</p>
-<p><strong>Pourquoi.</strong> Parce que le renouvellement annuel est la
-principale cause d'engorgement des préfectures. Le chiffre est sans appel :
+<p><strong>Ce qui existe déjà.</strong> La carte de quatre ans n'est pas une
+invention de ce programme. En principe, un salarié en CDI l'obtient après une
+première année, et un étudiant reçoit une carte qui couvre la fin de son cycle
+d'études, quatre ans au plus. Ce que nous ajoutons : la donner <em>dès le
+premier titre</em>, l'étendre aux contrats courts, et la détacher du cycle
+d'études.</p>
+<p><strong>Pourquoi.</strong> Parce que ce second examen, un an après le
+premier, occupe les préfectures sans rien leur apprendre. Les renouvellements,
+tous motifs confondus, sont l'essentiel de leur charge :
 <strong class="cle-texte">955 080 titres renouvelés l'an dernier contre 384 230
 premiers titres</strong> — deux fois et demie plus de dossiers de gens déjà là,
 déjà en règle, que de nouvelles arrivées.
@@ -228,9 +240,15 @@ aujourd'hui.</p>
         "Et si la personne perd son emploi ?",
         "Le titre ne tombe pas avec le contrat : <strong>il reste valide douze "
         "mois</strong> pour retrouver un emploi, une fois par période de "
-        "quatre ans.",
+        "quatre ans — y compris pour les contrats courts.",
         corps="<p>C'est la question que tout système de permis de travail doit "
-              "trancher, et que le programme laissait en blanc. Un titre qui "
+              "trancher, et le droit actuel y répond en partie. La carte "
+              "« salarié » est déjà prolongée d'un an en cas de chômage "
+              "involontaire, puis de la durée des droits au chômage. La carte "
+              "« travailleur temporaire », elle, n'est protégée que trois "
+              "mois, depuis le décret du 26 octobre 2026. Nous alignons les "
+              "contrats courts sur les autres.</p>"
+              "<p>Un titre qui "
               "s'éteint au premier licenciement rend le salarié captif — "
               "exactement ce que l'engagement prétend corriger. Un titre qui "
               "survit indéfiniment sans emploi transforme une immigration de "
@@ -360,7 +378,8 @@ qu'il finance.</p>
               "<p><strong>Trois verrous</strong> interdisaient la version "
               "précédente, et il faut les connaître avant de proposer quoi "
               "que ce soit dans ce domaine : la Constitution (décision "
-              "n° 2024-6 RIP) ; le droit de l'Union, où la directive 2011/98 "
+              "n° 2024-6 RIP) ; le droit de l'Union, où la directive sur le "
+              "permis unique (2011/98, remplacée en 2026 par la 2024/1233) "
               "garantit l'égalité de traitement en matière de sécurité "
               "sociale aux titulaires du permis unique, et où la CJUE censure "
               "régulièrement les discriminations indirectes ; et les "
@@ -433,13 +452,30 @@ constitutionnel les a censurés en 2024, et un plafond épuisé ne se conteste p
 devant un juge. Mais refuser les quotas ne dispense pas de répondre à la
 question qu'ils posent, et qui est légitime : <strong>qui décide, et comment le
 Parlement reprend-il la main ?</strong></p>
-<p><strong>Ce qui change.</strong> Un rapport annuel public et un débat
-obligatoire au Parlement sur des indicateurs publiés à l'avance. Les critères
+<p><strong>Ce qui change.</strong> La loi impose au Gouvernement un rapport
+annuel public au Parlement, sur des indicateurs fixés à l'avance. Et nous
+prenons un engagement politique : au gouvernement, nous demanderions chaque
+année l'inscription d'un débat sur ce rapport à l'ordre du jour des deux
+assemblées. Les critères
 de l'engagement 1 — durée de présence, durée d'activité, seuils de
 rémunération — sont fixés par la loi et révisables par elle, chaque année, à la
 hausse comme à la baisse. Ce n'est pas un plafond de volume : c'est un réglage
 de conditions, qui reste contestable devant un juge.</p>
 """
+
+    corps += g.note(
+        "<p><strong>Pourquoi ce débat n'est pas écrit dans la loi.</strong> "
+        "Ce programme promettait un débat « obligatoire ». Le Conseil "
+        "constitutionnel a censuré exactement cela le 25 janvier 2024, avec "
+        "les quotas : la loi ne peut pas « imposer au Parlement "
+        "l'organisation d'un débat en séance publique », parce que l'ordre du "
+        "jour relève de la Constitution. Il a en revanche validé le rapport "
+        "annuel. Nous gardons donc le rapport dans la loi, et le débat dans "
+        "nos engagements : un gouvernement suivant pourrait ne pas le tenir, "
+        "et il faut le dire.</p>"
+        "<p class=\"discret\">Conseil constitutionnel, décision "
+        "n° 2023-863 DC du 25 janvier 2024, paragraphes 6 à 9.</p>",
+        "avertissement")
 
     corps += g.gestes([
         "<strong>Le taux d'emploi ne décolle pas.</strong> Si, trois ans après "
@@ -572,8 +608,8 @@ plutôt que de laisser un contradicteur le remplir à notre place.</p>
         [["Immédiat, par décret",
           "Délais opposables et silence valant accord ; rendez-vous garanti "
           "sous quinze jours ; guichet physique de substitution",
-          "Réglementaire. Compatible avec la directive 2011/98, qui impose "
-          "déjà quatre mois"],
+          "Réglementaire. Compatible avec la directive 2024/1233, qui impose "
+          "déjà 90 jours"],
          ["Loi de finances, première année",
           "Gratuité des renouvellements ; taxe de première délivrance "
           "alignée sur le coût du traitement",
@@ -582,8 +618,8 @@ plutôt que de laisser un contradicteur le remplir à notre place.</p>
           "mesures réglementaires"],
          ["Loi, première année",
           "Suppression de l'autorisation de travail et de l'opposabilité de "
-          "la situation de l'emploi ; titre pluriannuel de quatre ans ; "
-          "survie du titre douze mois après la perte d'emploi",
+          "la situation de l'emploi ; titre de quatre ans dès la première "
+          "délivrance ; survie du titre douze mois après la perte d'emploi",
           "Loi nationale. Une loi courte, sur un seul sujet, qui abroge plus "
           "qu'elle n'ajoute"],
          ["Loi, première année",
@@ -594,8 +630,13 @@ plutôt que de laisser un contradicteur le remplir à notre place.</p>
           "pouvoir discrétionnaire — c'est ce que le Gouvernement a annoncé "
           "le 5 novembre 2026, avec une simple circulaire"],
          ["Loi, première année",
-          "Débat annuel, indicateurs publiés, critères révisables",
-          "Loi organique ou ordinaire selon le véhicule retenu"],
+          "Rapport annuel au Parlement, indicateurs publiés, critères "
+          "révisables",
+          "Loi ordinaire"],
+         ["Chaque année",
+          "Débat au Parlement sur le rapport",
+          "Aucune : engagement politique du Gouvernement. L'imposer par la "
+          "loi serait contraire à la Constitution (décision n° 2023-863 DC)"],
          ["Deux ans",
           "Asile jugé en six mois recours compris, puis trois mois à terme",
           "Articulé au règlement européen applicable depuis le 12 juin 2026 — "

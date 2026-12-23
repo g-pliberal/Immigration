@@ -76,7 +76,7 @@ ECHEANCES: dict[str, Echeance] = {
             r"après le 31 décembre, la régularisation par le travail ne "
             r"reposera plus",
             r"plus ouvert que l'article L\. 435-4 actuel",
-            r"Attente des trois ans de présence exigés \(art\. L\. 435-4\)",
+            r"Trois ans de présence exigés \(art\. L\. 435-4\)",
         ),
         a_faire="Passer au passé (« a expiré le 31 décembre 2026 »), décrire "
                 "le régime qui le remplace (circulaire, admission "

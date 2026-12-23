@@ -28,17 +28,17 @@ if (source && choix && sortie) {
   /* Une étape dont la durée est `null` n'a pas de terme : c'est le cas général
      de la colonne du milieu, où la loi ne promet rien. Elle ne s'additionne
      pas — on ne somme pas l'indéfini —, elle rend le total indéfini. */
-  const indefini = (etapes) => etapes.some(([, mois]) => mois === null);
+  const indefini = (etapes) => etapes.some((e) => e.compte && e.mois === null);
 
-  /* Le total d'un parcours : la somme des étapes bornées. Les étapes se
-     succèdent, elles ne se chevauchent pas — c'est une hypothèse, et elle est
-     favorable au droit actuel, qui superpose parfois deux démarches. */
+  /* Le total d'un parcours : la somme des étapes qui se suivent. Une étape
+     hors total court en même temps qu'une autre, vient après l'embauche ou
+     n'arrive qu'en cas de refus : elle est montrée, pas additionnée. */
   const total = (etapes) =>
-    etapes.reduce((somme, [, mois]) => somme + (mois || 0), 0);
+    etapes.reduce((somme, e) => somme + (e.compte ? e.mois || 0 : 0), 0);
 
   const enClair = (mois) => {
     if (mois < 1) return "moins d'un mois";
-    if (mois < 2) return "environ un mois";
+    if (mois < 1.5) return "environ un mois";
     if (mois < 12) return `environ ${Math.round(mois)} mois`;
     const annees = mois / 12;
     return `environ ${annees.toFixed(annees < 2 ? 1 : 0).replace(".", ",")} an${annees >= 2 ? "s" : ""}`;
@@ -55,16 +55,16 @@ if (source && choix && sortie) {
     const ouvert = indefini(etapes);
     const somme = total(etapes);
     const lignes = etapes
-      .map(([libelle, mois]) => {
-        if (mois === null) {
-          return `<li class="sans-terme"><span class="etape">${libelle}</span>
-            <span class="duree">sans terme</span>
-            <span class="barre ${genre} sans-terme"><span style="width:100%"></span></span></li>`;
-        }
-        const duree = mois === 0 ? "immédiat" : enClair(mois);
-        return `<li><span class="etape">${libelle}</span>
-          <span class="duree">${duree}</span>
-          <span class="barre ${genre}"><span style="width:${largeur(mois)}%"></span></span></li>`;
+      .map(({ libelle, mois, source, compte }) => {
+        const sansTerme = mois === null;
+        const duree = sansTerme ? "sans terme"
+          : mois === 0 ? "immédiat" : enClair(mois);
+        const classes = [sansTerme && "sans-terme", !compte && "hors-total"]
+          .filter(Boolean).join(" ");
+        return `<li class="${classes}"><span class="etape">${libelle}</span>
+          <span class="duree">${compte ? "" : "hors total · "}${duree}</span>
+          <span class="provenance">${source}</span>
+          <span class="barre ${genre}${sansTerme ? " sans-terme" : ""}"><span style="width:${sansTerme ? 100 : largeur(mois)}%"></span></span></li>`;
       })
       .join("");
     const resume = ouvert
@@ -88,10 +88,11 @@ if (source && choix && sortie) {
       <div class="parcours trois">
         ${c.colonnes.map(colonne).join("")}
       </div>
-      <p class="ecart"><strong>${enClair(Math.max(ecart, 0))}</strong> entre le
-      délai constaté aujourd'hui et le délai que la loi garantirait — à
-      contrôles identiques : identité vérifiée, casier consulté, contrat
-      contrôlé, étape consulaire maintenue.</p>
+      <p class="ecart">${ecart < 0.5
+        ? "<strong>Pas d'écart de délai</strong> dans ce cas : ce que le programme change est ailleurs."
+        : `<strong>${enClair(ecart)}</strong> entre le délai d'aujourd'hui et
+           le délai que la loi garantirait, identité vérifiée et casier
+           consulté dans les deux cas.`}</p>
       <p class="apropos">${c.note}</p>`;
   };
 
