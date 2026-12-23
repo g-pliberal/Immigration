@@ -61,20 +61,25 @@ tenaces : corriger l'un sans les autres ne produit presque rien.</p>
 
     corps += g.cle(
         "2. Le délai sans sanction, et le silence qui vaut refus",
-        "L'administration n'a, en pratique, aucune obligation de résultat sur "
-        "les délais — et son silence prolongé vaut décision de refus, qu'il "
-        "faut attaquer au tribunal.",
+        "L'administration a désormais 90 jours pour décider — mais rien ne la "
+        "sanctionne si elle les dépasse, et son silence vaut décision de "
+        "refus, qu'il faut attaquer au tribunal.",
         corps="<p>Dans presque tout le droit administratif français, le "
               "silence de l'administration vaut acceptation depuis la loi du "
               "12 novembre 2013, entrée en vigueur en 2014. Le droit des "
               "étrangers est l'une des grandes exceptions : là, le silence "
               "vaut rejet. La conséquence est mécanique — la lenteur devient "
               "gratuite pour celui qui la produit, et très coûteuse pour "
-              "celui qui la subit. C'est ainsi qu'un pays finit avec des "
+              "celui qui la subit. Le décret du 26 octobre 2026 a ramené le "
+              "délai de quatre mois à 90 jours, prolongeables de 30 jours "
+              "pour un dossier complexe : au terme, c'est toujours un refus "
+              "qui naît. C'est ainsi qu'un pays finit avec des "
               "files d'attente nocturnes devant ses préfectures et des "
               "référés pour obtenir un rendez-vous.</p>",
         source="Défenseur des droits, rapports sur la dématérialisation des "
                "services publics ; Conseil d'État, 3 juin 2022, n° 452798 ; "
+               "CESEDA, art. R. 432-2 (décret n° 2026-1001 du 26 octobre "
+               "2026) ; "
                "jurisprudence des référés « mesures utiles ».")
 
     corps += g.cle(
@@ -121,7 +126,7 @@ tenaces : corriger l'un sans les autres ne produit presque rien.</p>
                "irrégulière », janvier 2024." + g.renvoi("oqtf-executees"))
 
     corps += g.cle(
-        "5. Le titre d'un an, et la file d'attente qu'il crée",
+        "5. Le premier titre d'un an, et la file d'attente qu'il crée",
         "L'essentiel des demandes traitées en préfecture ne sont pas des "
         "arrivées : ce sont des renouvellements de gens déjà là, déjà en "
         "règle, déjà employés.",
@@ -129,10 +134,13 @@ tenaces : corriger l'un sans les autres ne produit presque rien.</p>
               "class=\"cle-texte\">955 080 titres renouvelés contre 384 230 "
               "premiers titres</strong> — deux fois et demie plus de "
               "renouvellements que d'arrivées, et une hausse de 7,6 % en un "
-              "an." + g.renvoi("renouvellements") + " Un titre d'un an oblige "
-              "son détenteur à redéposer un dossier tous les ans, deux à "
-              "quatre mois avant l'échéance.</p>"
-              "<p>Multiplié par des millions de titres valides, ce rythme "
+              "an." + g.renvoi("renouvellements") + " Une carte de quatre ans "
+              "existe déjà, mais en principe seulement après une première "
+              "année ; les contrats courts n'y ont pas accès, et la carte "
+              "d'un étudiant s'arrête avec son cycle d'études. Le premier "
+              "titre oblige donc à redéposer un dossier au bout d'un an, deux "
+              "à quatre mois avant l'échéance.</p>"
+              "<p>Ce second examen, quelques mois après le premier, "
               "engorge le guichet, occupe des agents à re-vérifier ce qu'ils "
               "ont vérifié l'an passé, et crée des ruptures de droits — perte "
               "d'emploi, de logement, de compte bancaire — quand le "

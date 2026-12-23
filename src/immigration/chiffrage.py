@@ -726,7 +726,8 @@ POSTES: list[Poste] = [
         "Titre maintenu douze mois après une perte d'emploi",
         "Déjà le cas pour la carte « salarié » : prolongée d'un an, puis de "
         "la durée des droits au chômage (art. L. 421-1 du CESEDA)",
-        "Étendu aux contrats courts, qui n'ont pas cette protection",
+        "Étendu aux contrats courts, protégés trois mois seulement depuis le "
+        "décret du 26 octobre 2026",
         "≈ 0 : le droit actuel fait déjà l'essentiel",
         lambda v, a: 0.0,
         "sans effet mesurable"),
@@ -843,8 +844,9 @@ POSTES: list[Poste] = [
     Poste(
         "rendre-des-comptes", "etat", "7",
         "Rapport annuel, indicateurs publiés, suivi de cohortes",
-        "Aucun débat annuel, aucun seuil d'alerte",
-        "Un débat obligatoire sur des indicateurs publiés à l'avance",
+        "Aucun seuil d'alerte publié à l'avance",
+        "Un rapport annuel au Parlement, sur des indicateurs fixés à "
+        "l'avance",
         "{cout-suivi} par an",
         lambda v, a: -v("cout-suivi") * _loi(a),
         "durable"),

@@ -159,15 +159,22 @@ un critère qui n'a rien à voir avec le candidat.</p>
         "<strong>La préfecture valide le titre</strong> à l'arrivée, souvent "
         "via le portail numérique, et le travailleur paie les taxes de "
         "délivrance.",
-        "<strong>Et l'on recommence</strong> : la plupart de ces titres valent "
-        "un an. Le renouvellement se demande deux à quatre mois avant "
-        "l'échéance, et rouvre la même file.",
+        "<strong>Et l'on recommence au bout d'un an</strong> : le premier titre "
+        "vaut en général un an. Le salarié en CDI peut ensuite obtenir une "
+        "carte de quatre ans, et l'étudiant une carte qui couvre la fin de "
+        "son cycle ; le « travailleur temporaire », lui, suit la durée de ses "
+        "contrats. Le renouvellement se demande deux à quatre mois avant "
+        "l'échéance.",
     ])
 
     corps += g.note(
         "<p><strong>Changer d'employeur n'est pas libre.</strong> "
         "L'autorisation de travail est attachée à un emploi ; en changer "
-        "suppose, pour beaucoup de titres, une nouvelle demande. Un salarié "
+        "suppose, pour beaucoup de titres, une nouvelle demande. Le décret du "
+        "26 octobre 2026 a desserré la règle : après une première "
+        "autorisation, l'interdiction de changer d'employeur passe de douze à "
+        "six mois, et tombe si l'employeur a commis un manquement grave. Elle "
+        "n'a pas disparu. Un salarié "
         "dont le droit au séjour dépend de son patron est un salarié qui ne "
         "négocie pas, ne dénonce pas, et ne part pas. C'est le contraire d'un "
         "marché du travail libre — et cela nuit d'abord aux salariés "
@@ -314,6 +321,11 @@ en cours de navette.</p>
         "pour les personnes nées en France. La plupart l'ont été pour un motif "
         "de procédure — l'absence de lien avec le texte déposé —, et non sur "
         "le fond.</p>"
+        "<p>Les quotas font exception, et avec eux le <strong>débat annuel "
+        "obligatoire</strong> au Parlement : la loi ne peut imposer aux "
+        "assemblées ni l'un ni l'autre, parce que leur ordre du jour relève "
+        "de la Constitution (paragraphes 6 à 8). Seul le rapport annuel a été "
+        "validé.</p>"
         "<p class=\"discret\">Décision n° 2023-863 DC du 25 janvier 2024.</p>")
 
     corps += g.note(

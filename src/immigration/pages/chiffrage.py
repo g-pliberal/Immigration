@@ -613,7 +613,7 @@ en plus, et en moins.</p>
           "de moins par an, et gratuits",
           "Plus"],
          ["Délai d'instruction d'un titre",
-          "Aucun délai garanti ; délais en hausse de 25 à 27 % en 2024 ; le "
+          "90 jours depuis octobre 2026, sans sanction ; délais en hausse de 25 à 27 % en 2024 ; le "
           "silence vaut refus",
           "Huit semaines, quatre pour un renouvellement ; le silence vaut "
           "accord", "Plus"],

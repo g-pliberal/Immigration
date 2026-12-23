@@ -1846,6 +1846,13 @@ body.calcul-en-cours main { opacity: 0.45; transition: opacity 0.2s; }
 /* La barre d'une étape occupe la largeur des deux colonnes de sa ligne. */
 .parcours .etapes .barre { grid-column: 1 / -1; margin-top: 0.15rem; height: 8px; }
 .parcours .etapes .barre > span { height: 6px; }
+/* D'où vient la durée, sous l'étape ; et les étapes montrées sans être
+   additionnées, en retrait. */
+.parcours .etapes .provenance {
+  grid-column: 1 / -1; color: var(--sur-creme-doux); font-size: 0.8rem;
+  line-height: 1.35;
+}
+.parcours .etapes > li.hors-total .barre > span { opacity: 0.45; }
 /* L'écart entre les deux parcours : c'est le chiffre que le lecteur emporte,
    et il ne doit pas se lire comme une phrase de plus. */
 .ecart {
